@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: StepGuide |cff00ff00下一步|r
+## Notes: 一步一步告诉你现在该做什么（任务、天赋、训练师、修理、卖东西）
+## Version: 1.6.4
+## OptionalDeps: Questie, QuestieDB
+## SavedVariablesPerCharacter: StepGuideDB
+
+Data.lua
+Travel.lua
+Paths.lua
+Core.lua
+Answer.lua
+Ask.lua

@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: Sidekick |cff00ff00小帮手|r
+## Notes: 奖励怎么选、背包检查、自动卖垃圾和修理、圣印祝福提醒、按怪推荐光环、低血量救命按钮、技能栏检查
+## Version: 1.10.1
+## SavedVariablesPerCharacter: SidekickDB
+
+Core.lua
+Perf.lua
+Gear.lua
+Vendor.lua
+Bags.lua
+Loot.lua
+Tips.lua
+Chat.lua
+Mail.lua
+Remind.lua
+AuraAdvice.lua
+Bars.lua
+AutoQuest.lua
+LootRoom.lua
